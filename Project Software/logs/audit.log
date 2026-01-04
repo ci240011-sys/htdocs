@@ -1,0 +1,12 @@
+[2026-01-04 19:14:31] User ID: 1, Action: LOGIN_FAILED, IP: ::1, Details: Failed login attempt for: testuser from IP: ::1
+[2026-01-04 19:14:45] User ID: 1, Action: LOGIN_FAILED, IP: ::1, Details: Failed login attempt for: testuser from IP: ::1
+[2026-01-04 19:15:13] User ID: 2, Action: LOGIN_FAILED, IP: ::1, Details: Failed login attempt for: admin from IP: ::1
+[2026-01-04 19:16:14] User ID: 1, Action: LOGIN_FAILED, IP: ::1, Details: Failed login attempt for: testuser from IP: ::1
+[2026-01-04 19:16:56] User ID: 1, Action: LOGOUT, IP: ::1, Details: User logged out from IP: ::1
+[2026-01-04 19:17:32] User ID: 4, Action: REGISTER, IP: ::1, Details: User registered: solihin (msolihin.rahim@gmail.com)
+[2026-01-04 19:17:44] User ID: 4, Action: LOGIN_ATTEMPT, IP: ::1, Details: User logged in, MFA required from IP: ::1
+[2026-01-04 19:17:52] User ID: 4, Action: MFA_VERIFIED, IP: ::1, Details: MFA verification successful
+[2026-01-04 19:18:11] User ID: 4, Action: LOGIN_ATTEMPT, IP: ::1, Details: User logged in, MFA required from IP: ::1
+[2026-01-04 19:18:28] User ID: 4, Action: MFA_VERIFIED, IP: ::1, Details: MFA verification successful
+[2026-01-05 12:04:29] User ID: 1, Action: LOGIN_FAILED, IP: ::1, Details: Failed login attempt for: testuser from IP: ::1
+[2026-01-05 12:04:41] User ID: 1, Action: LOGIN_FAILED, IP: ::1, Details: Failed login attempt for: testuser from IP: ::1
